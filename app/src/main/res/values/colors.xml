@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ios_black">#000000</color>
+    <color name="ios_surface">#141416</color>
+    <color name="ios_glass">#B30D0D0F</color>
+    <color name="ios_yellow">#FFD60A</color>
+    <color name="ios_white">#FFFFFF</color>
+    <color name="ios_gray">#8E8E93</color>
+    <color name="ios_divider">#2C2C2E</color>
+    <color name="ios_red">#FF453A</color>
+    <color name="ios_green">#30D158</color>
+</resources>
